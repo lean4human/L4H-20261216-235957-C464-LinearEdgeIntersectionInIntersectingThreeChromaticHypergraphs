@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235957-C464-LinearEdgeIntersectionInIntersectingThreeChromaticHypergraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "eb51c4aebc6179cc695c1d1654fc602be9072d6ad18cf82cab784b142743fb0b",
+      "source": {
+        "revision": "a6e6fc4aa6c3ff543290c99d41c27af1b2b130a7",
+        "path": "README.md",
+        "sha256": "4a81974c1f6e6f81affaf07439630975e15fab2fca89cabe14ea440b0f74907b",
+        "authors": [
+          "Paul Erdős",
+          "Saharon Shelah"
+        ],
+        "locator": "Erdős Problems 836, second main question under [Er74d], asking for a linear intersection bound. Erdős and Lovász, p. 613, paragraph after Theorem 8, asks whether a linear bound holds.",
+        "prior_credit": "Paul Erdős and Saharon Shelah posed the question, as attributed in the index. Erdős and Lovász recorded the rank divided by its logarithm as a lower bound and asked about a linear bound. Linmiao Xu formalized the linear bound by adapting Liam Price’s argument."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does an absolute constant $c>0$ exist such that for every $r$ and every $G$ satisfying the assumptions, there are distinct edges $e,f\\in E(G)$ with $|e\\cap f|\\ge c r$?",
+          "title": "Erdős Problem 836 on linear edge intersections in intersecting three-chromatic hypergraphs",
+          "value": "A uniform lower bound guarantees that some pair of distinct edges shares a fixed fraction of its vertices. A formal target fixes the colouring and edge distinctness assumptions for a proof."
+        },
+        "zh": {
+          "statement": "是否存在绝对常数 $c>0$，使得对满足上述条件的每个 $r$ 和每个 $G$，总能找到两条不同的边 $e,f\\in E(G)$，满足 $|e\\cap f|\\ge c r$？",
+          "title": "Erdős 第 836 题：相交且色数为三的超图的边交集线性下界",
+          "value": "统一的常数刻画各个均匀度下必然出现的边交集大小。形式化命题明确给出染色条件和两边互异的要求。"
+        }
+      }
+    }
+  }
 }
